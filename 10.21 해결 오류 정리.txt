@@ -1,0 +1,381 @@
+10.21 해결 오류 정리
+- 개발자 모드 콘솔 로그
+
+ ObjectMultiplex - orphaned data for stream "publicConfig"
+_write @ content.js:101
+b @ content.js:101
+(anonymous) @ content.js:101
+o.register.g.write @ content.js:101
+d @ content.js:55
+o.register.a.emit @ content.js:16
+T @ content.js:55
+M @ content.js:55
+o.register.E.push @ content.js:55
+_onMessage @ content.js:101
+(anonymous) @ content.js:101
+ Google Maps JavaScript API has been loaded directly without loading=async. This can result in suboptimal performance. For best-practice loading patterns please see https://goo.gle/js-api-loading
+Eda @ js?key=AIzaSyCGuiWVQ…e=ko&region=KR:1430
+(anonymous) @ js?key=AIzaSyCGuiWVQ…age=ko&region=KR:14
+(anonymous) @ js?key=AIzaSyCGuiWVQ…e=ko&region=KR:1729
+(anonymous) @ js?key=AIzaSyCGuiWVQ…e=ko&region=KR:1729
+ As of March 1st, 2025, google.maps.places.PlacesService is not available to new customers. Please use google.maps.places.Place instead. At this time, google.maps.places.PlacesService is not scheduled to be discontinued, but google.maps.places.Place is recommended over google.maps.places.PlacesService. While google.maps.places.PlacesService will continue to receive bug fixes for any major regressions, existing bugs in google.maps.places.PlacesService will not be addressed. At least 12 months notice will be given before support is discontinued. Please see https://developers.google.com/maps/legacy for additional details and https://developers.google.com/maps/documentation/javascript/places-migration-overview for the migration guide.
+pF @ js?key=AIzaSyCGuiWVQ…ge=ko&region=KR:675
+bootstrap @ main.js:176
+ As of March 1st, 2025, google.maps.places.Autocomplete is not available to new customers. Please use google.maps.places.PlaceAutocompleteElement instead. At this time, google.maps.places.Autocomplete is not scheduled to be discontinued, but google.maps.places.PlaceAutocompleteElement is recommended over google.maps.places.Autocomplete. While google.maps.places.Autocomplete will continue to receive bug fixes for any major regressions, existing bugs in google.maps.places.Autocomplete will not be addressed. At least 12 months notice will be given before support is discontinued. Please see https://developers.google.com/maps/legacy for additional details and https://developers.google.com/maps/documentation/javascript/places-migration-overview for the migration guide.
+aE @ js?key=AIzaSyCGuiWVQ…age=ko&region=KR:73
+attachAutocomplete @ autocomplete.js:24
+initAutocomplete @ autocomplete.js:12
+bootstrap @ main.js:179
+ As of March 1st, 2025, google.maps.places.Autocomplete is not available to new customers. Please use google.maps.places.PlaceAutocompleteElement instead. At this time, google.maps.places.Autocomplete is not scheduled to be discontinued, but google.maps.places.PlaceAutocompleteElement is recommended over google.maps.places.Autocomplete. While google.maps.places.Autocomplete will continue to receive bug fixes for any major regressions, existing bugs in google.maps.places.Autocomplete will not be addressed. At least 12 months notice will be given before support is discontinued. Please see https://developers.google.com/maps/legacy for additional details and https://developers.google.com/maps/documentation/javascript/places-migration-overview for the migration guide.
+aE @ js?key=AIzaSyCGuiWVQ…age=ko&region=KR:73
+attachAutocomplete @ autocomplete.js:24
+initAutocomplete @ autocomplete.js:13
+bootstrap @ main.js:179
+ As of March 1st, 2025, google.maps.places.Autocomplete is not available to new customers. Please use google.maps.places.PlaceAutocompleteElement instead. At this time, google.maps.places.Autocomplete is not scheduled to be discontinued, but google.maps.places.PlaceAutocompleteElement is recommended over google.maps.places.Autocomplete. While google.maps.places.Autocomplete will continue to receive bug fixes for any major regressions, existing bugs in google.maps.places.Autocomplete will not be addressed. At least 12 months notice will be given before support is discontinued. Please see https://developers.google.com/maps/legacy for additional details and https://developers.google.com/maps/documentation/javascript/places-migration-overview for the migration guide.
+aE @ js?key=AIzaSyCGuiWVQ…age=ko&region=KR:73
+attachAutocomplete @ autocomplete.js:24
+initAutocomplete @ autocomplete.js:14
+bootstrap @ main.js:179
+ applyPlannerPlan: 받은 plan 데이터: Object
+ applyPlannerPlan: plan.destination: Object
+ applyPlannerPlan: 저장된 tripMeta: Object
+ 🌐 [DEBUG] fetchPOIFromAPI 호출됨, placeId: ChIJTY2khwQY2jERlMZdzuX1VfA
+ As of March 1st, 2025, google.maps.places.PlacesService is not available to new customers. Please use google.maps.places.Place instead. At this time, google.maps.places.PlacesService is not scheduled to be discontinued, but google.maps.places.Place is recommended over google.maps.places.PlacesService. While google.maps.places.PlacesService will continue to receive bug fixes for any major regressions, existing bugs in google.maps.places.PlacesService will not be addressed. At least 12 months notice will be given before support is discontinued. Please see https://developers.google.com/maps/legacy for additional details and https://developers.google.com/maps/documentation/javascript/places-migration-overview for the migration guide.
+pF @ js?key=AIzaSyCGuiWVQ…ge=ko&region=KR:675
+fetchPOIFromAPI @ poiManager.js:203
+getPOIInfo @ poiManager.js:86
+(anonymous) @ ui.js:97
+renderWaypoints @ ui.js:91
+syncUi @ main.js:342
+(anonymous) @ main.js:148
+(anonymous) @ state.js:48
+updateState @ state.js:48
+applyPlannerPlan @ main.js:84
+checkForPlannerResult @ main.js:66
+bootstrap @ main.js:186
+ 🌐 [DEBUG] fetchPOIFromAPI 호출됨, placeId: ChIJ483Qk9YX2jERA0VOQV7d1tY
+ As of March 1st, 2025, google.maps.places.PlacesService is not available to new customers. Please use google.maps.places.Place instead. At this time, google.maps.places.PlacesService is not scheduled to be discontinued, but google.maps.places.Place is recommended over google.maps.places.PlacesService. While google.maps.places.PlacesService will continue to receive bug fixes for any major regressions, existing bugs in google.maps.places.PlacesService will not be addressed. At least 12 months notice will be given before support is discontinued. Please see https://developers.google.com/maps/legacy for additional details and https://developers.google.com/maps/documentation/javascript/places-migration-overview for the migration guide.
+pF @ js?key=AIzaSyCGuiWVQ…ge=ko&region=KR:675
+fetchPOIFromAPI @ poiManager.js:203
+getPOIInfo @ poiManager.js:86
+(anonymous) @ ui.js:97
+renderWaypoints @ ui.js:91
+syncUi @ main.js:342
+(anonymous) @ main.js:148
+(anonymous) @ state.js:48
+updateState @ state.js:48
+applyPlannerPlan @ main.js:84
+checkForPlannerResult @ main.js:66
+bootstrap @ main.js:186
+ 🌐 [DEBUG] fetchPOIFromAPI 호출됨, placeId: ChIJ0QX_Brki2jER-pZKNdqk_a8
+ As of March 1st, 2025, google.maps.places.PlacesService is not available to new customers. Please use google.maps.places.Place instead. At this time, google.maps.places.PlacesService is not scheduled to be discontinued, but google.maps.places.Place is recommended over google.maps.places.PlacesService. While google.maps.places.PlacesService will continue to receive bug fixes for any major regressions, existing bugs in google.maps.places.PlacesService will not be addressed. At least 12 months notice will be given before support is discontinued. Please see https://developers.google.com/maps/legacy for additional details and https://developers.google.com/maps/documentation/javascript/places-migration-overview for the migration guide.
+pF @ js?key=AIzaSyCGuiWVQ…ge=ko&region=KR:675
+fetchPOIFromAPI @ poiManager.js:203
+getPOIInfo @ poiManager.js:86
+(anonymous) @ ui.js:97
+renderWaypoints @ ui.js:91
+syncUi @ main.js:342
+(anonymous) @ main.js:148
+(anonymous) @ state.js:48
+updateState @ state.js:48
+applyPlannerPlan @ main.js:84
+checkForPlannerResult @ main.js:66
+bootstrap @ main.js:186
+ 🌐 [DEBUG] fetchPOIFromAPI 호출됨, placeId: ChIJTY2khwQY2jERlMZdzuX1VfA
+ As of March 1st, 2025, google.maps.places.PlacesService is not available to new customers. Please use google.maps.places.Place instead. At this time, google.maps.places.PlacesService is not scheduled to be discontinued, but google.maps.places.Place is recommended over google.maps.places.PlacesService. While google.maps.places.PlacesService will continue to receive bug fixes for any major regressions, existing bugs in google.maps.places.PlacesService will not be addressed. At least 12 months notice will be given before support is discontinued. Please see https://developers.google.com/maps/legacy for additional details and https://developers.google.com/maps/documentation/javascript/places-migration-overview for the migration guide.
+pF @ js?key=AIzaSyCGuiWVQ…ge=ko&region=KR:675
+fetchPOIFromAPI @ poiManager.js:203
+getPOIInfo @ poiManager.js:86
+(anonymous) @ ui.js:49
+hasClosedWaypoints @ ui.js:46
+calculateRoute @ main.js:448
+applyPlannerPlan @ main.js:132
+checkForPlannerResult @ main.js:66
+bootstrap @ main.js:186
+ 🌐 [DEBUG] fetchPOIFromAPI 호출됨, placeId: ChIJ483Qk9YX2jERA0VOQV7d1tY
+ As of March 1st, 2025, google.maps.places.PlacesService is not available to new customers. Please use google.maps.places.Place instead. At this time, google.maps.places.PlacesService is not scheduled to be discontinued, but google.maps.places.Place is recommended over google.maps.places.PlacesService. While google.maps.places.PlacesService will continue to receive bug fixes for any major regressions, existing bugs in google.maps.places.PlacesService will not be addressed. At least 12 months notice will be given before support is discontinued. Please see https://developers.google.com/maps/legacy for additional details and https://developers.google.com/maps/documentation/javascript/places-migration-overview for the migration guide.
+pF @ js?key=AIzaSyCGuiWVQ…ge=ko&region=KR:675
+fetchPOIFromAPI @ poiManager.js:203
+getPOIInfo @ poiManager.js:86
+(anonymous) @ ui.js:49
+hasClosedWaypoints @ ui.js:46
+calculateRoute @ main.js:448
+applyPlannerPlan @ main.js:132
+checkForPlannerResult @ main.js:66
+bootstrap @ main.js:186
+ 🌐 [DEBUG] fetchPOIFromAPI 호출됨, placeId: ChIJ0QX_Brki2jER-pZKNdqk_a8
+ As of March 1st, 2025, google.maps.places.PlacesService is not available to new customers. Please use google.maps.places.Place instead. At this time, google.maps.places.PlacesService is not scheduled to be discontinued, but google.maps.places.Place is recommended over google.maps.places.PlacesService. While google.maps.places.PlacesService will continue to receive bug fixes for any major regressions, existing bugs in google.maps.places.PlacesService will not be addressed. At least 12 months notice will be given before support is discontinued. Please see https://developers.google.com/maps/legacy for additional details and https://developers.google.com/maps/documentation/javascript/places-migration-overview for the migration guide.
+pF @ js?key=AIzaSyCGuiWVQ…ge=ko&region=KR:675
+fetchPOIFromAPI @ poiManager.js:203
+getPOIInfo @ poiManager.js:86
+(anonymous) @ ui.js:49
+hasClosedWaypoints @ ui.js:46
+calculateRoute @ main.js:448
+applyPlannerPlan @ main.js:132
+checkForPlannerResult @ main.js:66
+bootstrap @ main.js:186
+ ObjectMultiplex - orphaned data for stream "publicConfig"
+_write @ content.js:101
+b @ content.js:101
+(anonymous) @ content.js:101
+o.register.g.write @ content.js:101
+d @ content.js:55
+o.register.a.emit @ content.js:16
+T @ content.js:55
+M @ content.js:55
+o.register.E.push @ content.js:55
+_onMessage @ content.js:101
+(anonymous) @ content.js:101
+ Google Maps or planner elements not available: Object
+initPlannerAutocomplete @ planner.js:345
+(anonymous) @ planner.js:138
+ Planner autocomplete initialized successfully
+ 🔍 [DEBUG] resolveLocalMinutes 호출됨
+ 📅 [DEBUG] date: Tue Oct 21 2025 15:20:00 GMT+0900 (한국 표준시)
+ 🌍 [DEBUG] timeZone: Asia/Seoul
+ 📊 [DEBUG] offsetMinutes: 0
+ 🔍 [DEBUG] getLocalParts 호출됨
+ 📅 [DEBUG] date: Tue Oct 21 2025 15:20:00 GMT+0900 (한국 표준시)
+ 🌍 [DEBUG] timeZone: Asia/Seoul
+ 📊 [DEBUG] parts: Object
+ 📊 [DEBUG] wd: 2
+ ✅ [DEBUG] getLocalParts 결과: Object
+ ✅ [DEBUG] resolveLocalMinutes 결과: Object
+ 🔍 [DEBUG] resolveLocalMinutes 호출됨
+ 📅 [DEBUG] date: Tue Oct 21 2025 15:40:00 GMT+0900 (한국 표준시)
+ 🌍 [DEBUG] timeZone: Asia/Seoul
+ 📊 [DEBUG] offsetMinutes: 0
+ 🔍 [DEBUG] getLocalParts 호출됨
+ 📅 [DEBUG] date: Tue Oct 21 2025 15:40:00 GMT+0900 (한국 표준시)
+ 🌍 [DEBUG] timeZone: Asia/Seoul
+ 📊 [DEBUG] parts: Object
+ 📊 [DEBUG] wd: 2
+ ✅ [DEBUG] getLocalParts 결과: Object
+ ✅ [DEBUG] resolveLocalMinutes 결과: Object
+ 🔍 [DEBUG] resolveLocalMinutes 호출됨
+ 📅 [DEBUG] date: Tue Oct 21 2025 14:30:00 GMT+0900 (한국 표준시)
+ 🌍 [DEBUG] timeZone: Asia/Seoul
+ 📊 [DEBUG] offsetMinutes: 0
+ 🔍 [DEBUG] getLocalParts 호출됨
+ 📅 [DEBUG] date: Tue Oct 21 2025 14:30:00 GMT+0900 (한국 표준시)
+ 🌍 [DEBUG] timeZone: Asia/Seoul
+ 📊 [DEBUG] parts: Object
+ 📊 [DEBUG] wd: 2
+ ✅ [DEBUG] getLocalParts 결과: Object
+ ✅ [DEBUG] resolveLocalMinutes 결과: Object
+ 🔍 [DEBUG] resolveLocalMinutes 호출됨
+ 📅 [DEBUG] date: Tue Oct 21 2025 14:50:00 GMT+0900 (한국 표준시)
+ 🌍 [DEBUG] timeZone: Asia/Seoul
+ 📊 [DEBUG] offsetMinutes: 0
+ 🔍 [DEBUG] getLocalParts 호출됨
+ 📅 [DEBUG] date: Tue Oct 21 2025 14:50:00 GMT+0900 (한국 표준시)
+ 🌍 [DEBUG] timeZone: Asia/Seoul
+ 📊 [DEBUG] parts: Object
+ 📊 [DEBUG] wd: 2
+ ✅ [DEBUG] getLocalParts 결과: Object
+ ✅ [DEBUG] resolveLocalMinutes 결과: Object
+ 🔍 [DEBUG] resolveLocalMinutes 호출됨
+ 📅 [DEBUG] date: Tue Oct 21 2025 14:30:00 GMT+0900 (한국 표준시)
+ 🌍 [DEBUG] timeZone: Asia/Seoul
+ 📊 [DEBUG] offsetMinutes: 0
+ 🔍 [DEBUG] getLocalParts 호출됨
+ 📅 [DEBUG] date: Tue Oct 21 2025 14:30:00 GMT+0900 (한국 표준시)
+ 🌍 [DEBUG] timeZone: Asia/Seoul
+ 📊 [DEBUG] parts: Object
+ 📊 [DEBUG] wd: 2
+ ✅ [DEBUG] getLocalParts 결과: Object
+ ✅ [DEBUG] resolveLocalMinutes 결과: Object
+ 🔍 [DEBUG] resolveLocalMinutes 호출됨
+ 📅 [DEBUG] date: Tue Oct 21 2025 14:50:00 GMT+0900 (한국 표준시)
+ 🌍 [DEBUG] timeZone: Asia/Seoul
+ 📊 [DEBUG] offsetMinutes: 0
+ 🔍 [DEBUG] getLocalParts 호출됨
+ 📅 [DEBUG] date: Tue Oct 21 2025 14:50:00 GMT+0900 (한국 표준시)
+ 🌍 [DEBUG] timeZone: Asia/Seoul
+ 📊 [DEBUG] parts: Object
+ 📊 [DEBUG] wd: 2
+ ✅ [DEBUG] getLocalParts 결과: Object
+ ✅ [DEBUG] resolveLocalMinutes 결과: Object
+ 🔍 [DEBUG] resolveLocalMinutes 호출됨
+ 📅 [DEBUG] date: Tue Oct 21 2025 15:20:00 GMT+0900 (한국 표준시)
+ 🌍 [DEBUG] timeZone: Asia/Seoul
+ 📊 [DEBUG] offsetMinutes: 0
+ 🔍 [DEBUG] getLocalParts 호출됨
+ 📅 [DEBUG] date: Tue Oct 21 2025 15:20:00 GMT+0900 (한국 표준시)
+ 🌍 [DEBUG] timeZone: Asia/Seoul
+ 📊 [DEBUG] parts: Object
+ 📊 [DEBUG] wd: 2
+ ✅ [DEBUG] getLocalParts 결과: Object
+ ✅ [DEBUG] resolveLocalMinutes 결과: Object
+ 🔍 [DEBUG] resolveLocalMinutes 호출됨
+ 📅 [DEBUG] date: Tue Oct 21 2025 15:40:00 GMT+0900 (한국 표준시)
+ 🌍 [DEBUG] timeZone: Asia/Seoul
+ 📊 [DEBUG] offsetMinutes: 0
+ 🔍 [DEBUG] getLocalParts 호출됨
+ 📅 [DEBUG] date: Tue Oct 21 2025 15:40:00 GMT+0900 (한국 표준시)
+ 🌍 [DEBUG] timeZone: Asia/Seoul
+ 📊 [DEBUG] parts: Object
+ 📊 [DEBUG] wd: 2
+ ✅ [DEBUG] getLocalParts 결과: Object
+ ✅ [DEBUG] resolveLocalMinutes 결과: Object
+ 🔍 [DEBUG] resolveLocalMinutes 호출됨
+ 📅 [DEBUG] date: Tue Oct 21 2025 16:10:00 GMT+0900 (한국 표준시)
+ 🌍 [DEBUG] timeZone: Asia/Seoul
+ 📊 [DEBUG] offsetMinutes: 0
+ 🔍 [DEBUG] getLocalParts 호출됨
+businessHours.js:11 📅 [DEBUG] date: Tue Oct 21 2025 16:10:00 GMT+0900 (한국 표준시)
+businessHours.js:12 🌍 [DEBUG] timeZone: Asia/Seoul
+businessHours.js:28 📊 [DEBUG] parts: Object
+businessHours.js:29 📊 [DEBUG] wd: 2
+businessHours.js:40 ✅ [DEBUG] getLocalParts 결과: Object
+businessHours.js:246 ✅ [DEBUG] resolveLocalMinutes 결과: Object
+businessHours.js:237 🔍 [DEBUG] resolveLocalMinutes 호출됨
+businessHours.js:238 📅 [DEBUG] date: Tue Oct 21 2025 16:30:00 GMT+0900 (한국 표준시)
+businessHours.js:239 🌍 [DEBUG] timeZone: Asia/Seoul
+businessHours.js:240 📊 [DEBUG] offsetMinutes: 0
+businessHours.js:10 🔍 [DEBUG] getLocalParts 호출됨
+businessHours.js:11 📅 [DEBUG] date: Tue Oct 21 2025 16:30:00 GMT+0900 (한국 표준시)
+businessHours.js:12 🌍 [DEBUG] timeZone: Asia/Seoul
+businessHours.js:28 📊 [DEBUG] parts: Object
+businessHours.js:29 📊 [DEBUG] wd: 2
+businessHours.js:40 ✅ [DEBUG] getLocalParts 결과: Object
+businessHours.js:246 ✅ [DEBUG] resolveLocalMinutes 결과: Object
+businessHours.js:237 🔍 [DEBUG] resolveLocalMinutes 호출됨
+businessHours.js:238 📅 [DEBUG] date: Tue Oct 21 2025 16:10:00 GMT+0900 (한국 표준시)
+businessHours.js:239 🌍 [DEBUG] timeZone: Asia/Seoul
+businessHours.js:240 📊 [DEBUG] offsetMinutes: 0
+businessHours.js:10 🔍 [DEBUG] getLocalParts 호출됨
+businessHours.js:11 📅 [DEBUG] date: Tue Oct 21 2025 16:10:00 GMT+0900 (한국 표준시)
+businessHours.js:12 🌍 [DEBUG] timeZone: Asia/Seoul
+businessHours.js:28 📊 [DEBUG] parts: Object
+businessHours.js:29 📊 [DEBUG] wd: 2
+businessHours.js:40 ✅ [DEBUG] getLocalParts 결과: Object
+businessHours.js:246 ✅ [DEBUG] resolveLocalMinutes 결과: Object
+businessHours.js:237 🔍 [DEBUG] resolveLocalMinutes 호출됨
+businessHours.js:238 📅 [DEBUG] date: Tue Oct 21 2025 16:30:00 GMT+0900 (한국 표준시)
+businessHours.js:239 🌍 [DEBUG] timeZone: Asia/Seoul
+businessHours.js:240 📊 [DEBUG] offsetMinutes: 0
+businessHours.js:10 🔍 [DEBUG] getLocalParts 호출됨
+businessHours.js:11 📅 [DEBUG] date: Tue Oct 21 2025 16:30:00 GMT+0900 (한국 표준시)
+businessHours.js:12 🌍 [DEBUG] timeZone: Asia/Seoul
+businessHours.js:28 📊 [DEBUG] parts: Object
+businessHours.js:29 📊 [DEBUG] wd: 2
+businessHours.js:40 ✅ [DEBUG] getLocalParts 결과: Object
+businessHours.js:246 ✅ [DEBUG] resolveLocalMinutes 결과: Object
+js?key=AIzaSyCGuiWVQgNS8egFImIxqQjA1LFI47TBmw8&libraries=places&v=weekly&language=ko&region=KR:1331 As of February 21st, 2024, google.maps.Marker is deprecated. Please use google.maps.marker.AdvancedMarkerElement instead. At this time, google.maps.Marker is not scheduled to be discontinued, but google.maps.marker.AdvancedMarkerElement is recommended over google.maps.Marker. While google.maps.Marker will continue to receive bug fixes for any major regressions, existing bugs in google.maps.Marker will not be addressed. At least 12 months notice will be given before support is discontinued. Please see https://developers.google.com/maps/deprecations for additional details and https://developers.google.com/maps/documentation/javascript/advanced-markers/migration for the migration guide.
+_.cp @ js?key=AIzaSyCGuiWVQgNS8egFImIxqQjA1LFI47TBmw8&libraries=places&v=weekly&language=ko&region=KR:1331
+(anonymous) @ map.js:158
+updateMarkers @ map.js:154
+renderRoute @ map.js:48
+calculateRoute @ main.js:477
+content.js:101 ObjectMultiplex - orphaned data for stream "publicConfig"
+_write @ content.js:101
+config.js:97 getAirportPosition: tripMeta.airportPosition 사용: Object
+directions.js:8 Directions request returned no results.
+airportReturnSystem.js:93 실시간 경로 계산 실패, 추정값 사용: Error: 경로 계산 실패: ZERO_RESULTS
+    at airportReturnSystem.js:126:16
+    at g (directions.js:147:317)
+    at directions.js:8:444
+    at Aka.Dg (directions.js:4:426)
+    at Object.c (common.js:106:81)
+    at maps.googleapis.com/maps/api/js/DirectionsService.Route?5m4&1m3&1m2&1d36.1041262&2d129.3889224&5m4&1m3&1m2&1d1.3644&2d103.9915&6e2&9sKR&12sko&17m4&1v1761024840&3e3&3e1&4e2&23e1&r_url=https%3A%2F%2Fbokchii.github.io%2F10.13-via-flight-travel-planner%2Fnavigation.html&callback=_xdc_._y5phht&key=AIzaSyCGuiWVQgNS8egFImIxqQjA1LFI47TBmw8&token=110063:1:28
+calculateRealTimeToAirport @ airportReturnSystem.js:93
+main.js:583 실시간 공항 복귀 알림 실패, 기존 시스템 사용: ReferenceError: ALERT_LEVELS is not defined
+    at generateAirportReturnMessage (airportReturnSystem.js:176:23)
+    at maybeNotifyReturnDeadline (main.js:561:26)
+    at async main.js:149:5
+maybeNotifyReturnDeadline @ main.js:583
+config.js:97 getAirportPosition: tripMeta.airportPosition 사용: Object
+emergencyMode.js:97 공항까지 예상 이동 시간 계산: 4665.0km → 144분 (교통상황: 1.2x)
+config.js:97 getAirportPosition: tripMeta.airportPosition 사용: Object
+directions.js:8 Directions request returned no results.
+airportReturnSystem.js:93 실시간 경로 계산 실패, 추정값 사용: Error: 경로 계산 실패: ZERO_RESULTS
+    at airportReturnSystem.js:126:16
+    at g (directions.js:147:317)
+    at directions.js:8:444
+    at Aka.Dg (directions.js:4:426)
+    at Object.c (common.js:106:81)
+    at maps.googleapis.com/maps/api/js/DirectionsService.Route?5m4&1m3&1m2&1d36.1041262&2d129.3889224&5m4&1m3&1m2&1d1.3644&2d103.9915&6e2&9sKR&12sko&17m4&1v1761024840&3e3&3e1&4e2&23e1&r_url=https%3A%2F%2Fbokchii.github.io%2F10.13-via-flight-travel-planner%2Fnavigation.html&callback=_xdc_._y5phht&key=AIzaSyCGuiWVQgNS8egFImIxqQjA1LFI47TBmw8&token=110063:1:28
+calculateRealTimeToAirport @ airportReturnSystem.js:93
+main.js:583 실시간 공항 복귀 알림 실패, 기존 시스템 사용: ReferenceError: ALERT_LEVELS is not defined
+    at generateAirportReturnMessage (airportReturnSystem.js:176:23)
+    at maybeNotifyReturnDeadline (main.js:561:26)
+    at async main.js:149:5
+maybeNotifyReturnDeadline @ main.js:583
+config.js:97 getAirportPosition: tripMeta.airportPosition 사용: Object
+emergencyMode.js:97 공항까지 예상 이동 시간 계산: 4665.0km → 144분 (교통상황: 1.2x)
+content.js:101 ObjectMultiplex - orphaned data for stream "publicConfig"
+_write @ content.js:101
+content.js:101 ObjectMultiplex - orphaned data for stream "publicConfig"
+_write @ content.js:101
+b @ content.js:101
+(anonymous) @ content.js:101
+o.register.g.write @ content.js:101
+d @ content.js:55
+o.register.a.emit @ content.js:16
+T @ content.js:55
+M @ content.js:55
+o.register.E.push @ content.js:55
+_onMessage @ content.js:101
+(anonymous) @ content.js:101
+content.js:101 ObjectMultiplex - orphaned data for stream "publicConfig"
+_write @ content.js:101
+b @ content.js:101
+(anonymous) @ content.js:101
+o.register.g.write @ content.js:101
+d @ content.js:55
+o.register.a.emit @ content.js:16
+T @ content.js:55
+M @ content.js:55
+o.register.E.push @ content.js:55
+_onMessage @ content.js:101
+(anonymous) @ content.js:101
+content.js:1 Disconnected from polkadot{.js}-0x6e10e163a1550e8d-content
+content.js:101 ObjectMultiplex - orphaned data for stream "publicConfig"
+_write @ content.js:101
+b @ content.js:101
+(anonymous) @ content.js:101
+o.register.g.write @ content.js:101
+d @ content.js:55
+o.register.a.emit @ content.js:16
+T @ content.js:55
+M @ content.js:55
+o.register.E.push @ content.js:55
+_onMessage @ content.js:101
+(anonymous) @ content.js:101
+content.js:101 ObjectMultiplex - orphaned data for stream "publicConfig"
+_write @ content.js:101
+content.js:101 ObjectMultiplex - orphaned data for stream "publicConfig"
+_write @ content.js:101
+content.js:101 ObjectMultiplex - orphaned data for stream "publicConfig"
+_write @ content.js:101
+content.js:101 ObjectMultiplex - orphaned data for stream "publicConfig"
+_write @ content.js:101
+content.js:101 ObjectMultiplex - orphaned data for stream "publicConfig"
+_write @ content.js:101
+content.js:101 ObjectMultiplex - orphaned data for stream "publicConfig"
+_write @ content.js:101
+content.js:101 ObjectMultiplex - orphaned data for stream "publicConfig"
+_write @ content.js:101
+content.js:101 ObjectMultiplex - orphaned data for stream "publicConfig"
+_write @ content.js:101
+content.js:101 ObjectMultiplex - orphaned data for stream "publicConfig"
+_write @ content.js:101
+content.js:101 ObjectMultiplex - orphaned data for stream "publicConfig"
+_write @ content.js:101
+content.js:101 ObjectMultiplex - orphaned data for stream "publicConfig"
+_write @ content.js:101
+content.js:101 ObjectMultiplex - orphaned data for stream "publicConfig"
+_write @ content.js:101
+content.js:101 ObjectMultiplex - orphaned data for stream "publicConfig"
+_write @ content.js:101
+content.js:101 ObjectMultiplex - orphaned data for stream "publicConfig"
+_write @ content.js:101
+content.js:101 ObjectMultiplex - orphaned data for stream "publicConfig"
+_write @ content.js:101
+content.js:101 ObjectMultiplex - orphaned data for stream "publicConfig"
+_write @ content.js:101
+content.js:101 ObjectMultiplex - orphaned data for stream "publicConfig"
+_write @ content.js:101
+content.js:101 ObjectMultiplex - orphaned data for stream "publicConfig"
+_write @ content.js:101
